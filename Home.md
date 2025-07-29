@@ -1,1 +1,1 @@
-Welcome to the shaman2016.github.io wiki!
+Сайт: https://shaman2016scratch.github.io/shaman2016.github.io/
